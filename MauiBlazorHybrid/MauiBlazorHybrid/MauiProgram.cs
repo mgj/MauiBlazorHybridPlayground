@@ -1,6 +1,7 @@
 ﻿using Microsoft.Extensions.Logging;
 using MauiBlazorHybrid.Shared.Services;
 using MauiBlazorHybrid.Services;
+using MudBlazor.Services;
 
 namespace MauiBlazorHybrid;
 
@@ -20,6 +21,7 @@ public static class MauiProgram
         builder.Services.AddSingleton<IFormFactor, FormFactor>();
 
         builder.Services.AddMauiBlazorWebView();
+        builder.Services.AddMudServices();
 
 #if DEBUG
         builder.Services.AddBlazorWebViewDeveloperTools();
