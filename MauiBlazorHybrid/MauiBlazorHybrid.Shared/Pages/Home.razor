@@ -5,9 +5,24 @@
 
 <PageTitle>Home</PageTitle>
 
+<!-- Without this, the border of Variant.Outlined is not shown
+    when deployed on Android but it IS shown on e.g. Windows.
+<style>
+    .mud-button-outlined {
+        border-width: 1px !important;
+        border-style: solid !important;
+    }
+</style>
+-->
+
 <h1>Hello, world!</h1>
 
 Welcome to your new app running on <em>@factor</em> using <em>@platform</em>.
+
+<MudButton Variant="Variant.Outlined" Color="Color.Primary">BUTTON</MudButton>
+<MudButton Variant="Variant.Outlined" Style="border-color:#4be2ab !important; color:#4be2ab;">
+    BUTTON
+</MudButton>
 
 @code {
     private string factor => FormFactor.GetFormFactor();
